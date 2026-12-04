@@ -1,25 +1,35 @@
-![Coding student](https://github.com/Tchissolayasmin-2007/Tchissolayasmin-2007/blob/main/Tchissola%20Yasmin.jpg)
+Coding student](https://github.com/Tchissolayasmin-2007/Tchissolayasmin-2007/blob/main/Tchissola%20Yasmin.jpg)
+### Hi there, I'm Tchissola Yasmin 👋
 
-# Hi there 👋🏾, My name is Tchissola Yasmin
-My name is Tchissola Yasmin. I live in Angola and graduated from high school in the Year 2024. I took the Kaplan English Test in February 2025 and scored 543 (C2). I also got an overall Duolingo English test score of 130 in August 2024, and from TOEFL iBT in February 2025, I got 88 as an overall score, so I can consider myself fluent in English. I have also been learning Spanish since I was 12, so I am fluent in Spanish. So, I enjoy learning new languages, not only to talk to people but also to program computers; this is why I decided to expand my coding knowledge.
+I am a Bachelor of Information Technology student at **Murdoch University Dubai**, pursuing a double major in **Cyber Security & Forensics** and **Computer Science**. I enjoy bridging low-level systems engineering with enterprise risk management and cloud security.
 
-I usually code with Java, Python, and JavaScript, and I created this page to share some of my recent projects on the following REPLIT page: 
-My REPLIT page: https://replit.com/@Tchissolados.
+---
 
-You can also check the following links to see some of my work on Google Collab:
-- Petrol Consumption Prediction: https://colab.research.google.com/drive/1ZBYlNJf8RKY0VmaONWDiTIGPzEXLDZzy?usp=sharing
-- House Price Prediction using Keras: https://colab.research.google.com/drive/13jELRnIaKWaai4BYLEQfBa29ph6639U4?usp=sharing
-- Movie recommendation Engine: https://colab.research.google.com/drive/1kCN4zIUeC4av0fafvZzo1NGLwfIAgcNY?usp=sharing
-- multi-class regression algorithm: https://colab.research.google.com/drive/1SOAlpkVxxxvPfQrl3DUn2Q5bP5vxnDn-?usp=sharing
-- Logistic Regression analysis:https://colab.research.google.com/drive/1ss3xqfTIV6bjiFMSWqSEEo2miEg7PE-9?usp=sharing
-- binary class classification: https://colab.research.google.com/drive/17pvxk-LUQqn2OiUf0MPKoYKfRgDJCmST?usp=sharing
-- Titanic Survival Prediction: https://colab.research.google.com/drive/1W4E9yS5ftRKCr9JWvrEdg_2epcoh0Hm-?usp=sharing
-- Weather Data Visualization: https://colab.research.google.com/drive/1heHRQNkOEM5y_g5Zd1-xol4Wz-Bc6oVu?usp=sharing
-- Gradient Descent function: https://colab.research.google.com/drive/1oTOfgrSgIzM2uyFVVhZP-lZZ0C8ummxW?usp=sharing
-  
-My e-mail is tchissola.santos07@gmail.com 
+### 🔐 Currently Working On
+- Preparing for the **ISC2 Certified in Cybersecurity (CC)** certification
+- Building low-level systems projects in **x86 MASM Assembly** and **C**
+- Configuring enterprise networking topologies (**IPv4 subnetting, OSPF routing**) and hardening **Linux servers**
 
-Please reach out for comments...
+---
+
+### 🛠️ Technical Stack & Tools
+- **Languages:** Python, C, x86 8086 Assembly, SQL, Bash
+- **Systems & Networking:** Ubuntu Linux, Windows Server, Oracle VM VirtualBox, DOSBox, Apache2, OSPF/IPv4
+- **Security & Governance:** Risk Assessment & Management, Cloud Forensics, Information Security Management
+- **Workflow:** Git, GitHub, Agile/Scrum, Canva
+
+---
+
+### 📌 Featured Projects
+- **[12-Hour Digital Clock Simulator (x86 Assembly)](link-to-repo):** Modular MASM application running in DOSBox utilizing low-level interrupt handling and structured procedures (`clock_proc`, `time_proc`, `print_values`).
+- **[Procedural Python Banking System](link-to-repo):** CLI banking application built across two Agile sprints with modular transaction logic and documented sprint retrospectives.
+- **[Cloud Web Server Deployment](link-to-repo):** Provisioned and configured an Apache2 web server on an Ubuntu Linux cloud instance with custom DNS mapping.
+
+---
+
+### 📫 Connect With Me
+- **LinkedIn:** [linkedin.com/in/your-handle](www.linkedin.com/in/tchissola-santos-322334454)
+- **Email:** tchissola.santos07@gmail.com
 
 
 
